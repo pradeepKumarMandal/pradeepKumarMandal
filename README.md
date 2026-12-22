@@ -49,7 +49,24 @@ Git | GitHub | VS Code
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pradeepKumarMandal&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
+
 ---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/pradeepKumarMandal/pradeepKumarMandal/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/pradeepKumarMandal/pradeepKumarMandal/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/pradeepKumarMandal/pradeepKumarMandal/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
+
+---
+
 
 ### 🔥 GitHub Contribution Streak
 
